@@ -121,3 +121,69 @@
     @apply bg-background text-foreground antialiased;
   }
 }
+
+/* Syntax highlighting tokens aligned with light & .dark palettes */
+.hljs {
+  background: transparent;
+  color: var(--foreground);
+}
+.hljs-comment,
+.hljs-quote {
+  color: var(--muted-foreground);
+  font-style: italic;
+}
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-subst {
+  color: oklch(0.48 0.16 290);
+  font-weight: 500;
+}
+.hljs-string,
+.hljs-doctag,
+.hljs-regexp {
+  color: oklch(0.46 0.13 155);
+}
+.hljs-number,
+.hljs-literal,
+.hljs-variable,
+.hljs-template-variable {
+  color: oklch(0.52 0.15 45);
+}
+.hljs-title,
+.hljs-section,
+.hljs-function .hljs-title,
+.hljs-attr {
+  color: oklch(0.45 0.14 235);
+}
+.hljs-type,
+.hljs-class .hljs-title,
+.hljs-built_in {
+  color: oklch(0.48 0.12 195);
+}
+.dark .hljs-keyword,
+.dark .hljs-selector-tag,
+.dark .hljs-subst {
+  color: oklch(0.76 0.14 295);
+}
+.dark .hljs-string,
+.dark .hljs-doctag,
+.dark .hljs-regexp {
+  color: oklch(0.76 0.13 155);
+}
+.dark .hljs-number,
+.dark .hljs-literal,
+.dark .hljs-variable,
+.dark .hljs-template-variable {
+  color: oklch(0.8 0.13 60);
+}
+.dark .hljs-title,
+.dark .hljs-section,
+.dark .hljs-function .hljs-title,
+.dark .hljs-attr {
+  color: oklch(0.76 0.13 235);
+}
+.dark .hljs-type,
+.dark .hljs-class .hljs-title,
+.dark .hljs-built_in {
+  color: oklch(0.76 0.11 190);
+}
